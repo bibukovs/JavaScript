@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Лабораторна №7: HTTP-запити</title>
+    <style>
+        body { max-width: 40rem; margin: 2rem auto; padding: 0 1rem; font-family: system-ui, sans-serif; line-height: 1.5; }
+        input { box-sizing: border-box; width: 100%; padding: .5rem; margin: .25rem 0 .75rem; font: inherit; }
+        button { padding: .5rem 1rem; font: inherit; }
+        pre { padding: 1rem; border: 1px solid #999; white-space: pre-wrap; overflow-wrap: anywhere; }
+    </style>
+    <script src="script.js" defer></script>
+</head>
+<body>
+<h1>HTTP-запит</h1>
+<form id="request-form">
+    <label for="url-input">Адреса запиту</label>
+    <input type="url" id="url-input" placeholder="https://jsonplaceholder.typicode.com/posts/1" required>
+    <button type="submit" id="send-button">Надіслати запит</button>
+</form>
+<p id="status" role="status"></p>
+<pre id="result"></pre>
+</body>
+</html>
